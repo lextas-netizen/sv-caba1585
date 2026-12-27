@@ -1,12 +1,12 @@
 {
  "id": "./",
- "name": "Sveikatos valdymo centras",
- "short_name": "Sveikata",
+ "name": "Andrius",
+ "short_name": "Andrius",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#1e3a8a",
- "theme_color": "#1e3a8a",
+ "background_color": "#0c3a43",
+ "theme_color": "#0c3a43",
  "icons": [
   {
    "src": "icon-192.png",
